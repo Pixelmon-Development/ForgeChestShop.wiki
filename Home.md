@@ -10,10 +10,14 @@ type
 ```
 
 For example:
+
 ![](https://i.gyazo.com/9725ef520578b4cf6da681c164cc76ae.png)
+
 The above sign would create a shop where the person clicking it purchases 6 stone for $1.
 
 Which would look like so:
+
 ![](https://i.gyazo.com/53df604aacf2b2f3f1e719478a9f5603.png)
+
 The bottom line is left blank for item-type overflow.
 
