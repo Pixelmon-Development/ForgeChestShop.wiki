@@ -21,3 +21,7 @@ Which would look like so:
 
 The bottom line is left blank for item-type overflow.
 
+## Config
+The lines on the sign can be configured under sign lines at ForgeChestShop/config.yml
+
+
